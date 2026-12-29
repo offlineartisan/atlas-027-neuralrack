@@ -1,10 +1,16 @@
 # atlas-027-neuralrack
 
-Neural model (.nam/.json) and IR loader (VST3/CLAP/LV2)
+**Parallel heads** · Blend two amp heads behind a three-band EQ.
+
+![Atlas 027 Parallel heads CLAP editor with Head-A, Head-B, Balance and Tone controls](docs/screenshot.png)
+
+[More in Amps and pedals](https://github.com/offlineartisan/gedk-atlas#amps-and-pedals) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [brummer10/NeuralRack](https://github.com/brummer10/NeuralRack) (BSD-3-Clause) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Neural model (.nam/.json) and IR loader (VST3/CLAP/LV2)
 
 ## Download (Linux & macOS CLAP)
 
